@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvel vs. DC Hero Chess</title>
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">Marvel vs. DC Chess</div>
+    <div class="status-pill-group">
+      <span id="turnBanner" class="status-pill">Turn: Marvel</span>
+      <span id="thinkingBadge" class="status-pill thinking-badge hidden">
+        <span class="spinner"></span> Thinking...
+      </span>
+      <span id="warningBanner" class="status-pill warning-badge">Ready</span>
+    </div>
+    <div class="controls">
+      <select id="sideSelect" title="Choose Side">
+        <option value="marvel" selected>Play Marvel</option>
+        <option value="dc">Play DC</option>
+      </select>
+      <select id="difficultySelect" title="AI Difficulty">
+        <option value="easy">Easy AI</option>
+        <option value="normal" selected>Normal AI</option>
+        <option value="hard">Hard AI</option>
+        <option value="expert">Expert AI</option>
+      </select>
+      <button id="newGameBtn" type="button" class="primary-btn">New Game</button>
+      <button id="toggleLogBtn" type="button">Battle Log</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="board-wrapper">
+      <div id="board" class="chessboard" aria-label="Chess Board"></div>
+      <div id="abilityBar" class="ability-bar hidden"></div>
+    </div>
+  </main>
+
+  <div id="heroTooltip" class="hero-tooltip hidden" role="tooltip"></div>
+
+  <aside id="logDrawer" class="log-drawer">
+    <div class="drawer-header">
+      <h2>Battle Log</h2>
+      <button id="closeLogBtn" type="button">X</button>
+    </div>
+    <ul id="eventLog" class="event-log"></ul>
+  </aside>
+
+  <script src="app.js?v=11"></script>
+</body>
+</html>
