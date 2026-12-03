@@ -1,6 +1,7 @@
-Marvel vs. DC Hero Chess is a full-stack web application that blends classic chess rules with superhero abilities, custom SVG pieces, hero emblems, and an AI opponent powered by Minimax search.
+Marvel vs. DC Hero Chess:
 
-Play as either Marvel or DC across four difficulty levels, deploy one-time hero powers to turn the tide of battle, and track every move in the real-time battle log.
+A full-stack web application that blends classic chess rules with superhero abilities, custom SVG pieces, hero emblems, and an AI opponent powered by Minimax search. 
+You can play as either Marvel or DC across four difficulty levels, deploy one-time hero powers to turn the tide of battle, and track every move in the real-time battle log.
 
 Features:
 
